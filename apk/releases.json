@@ -1,15 +1,15 @@
 [
  {
-  "tag_name": "buyutec-android-v1.0.1",
-  "name": "Büyüteç 1.0.1",
+  "tag_name": "buyutec-android-v1.0.2",
+  "name": "Büyüteç 1.0.2",
   "draft": false,
   "prerelease": false,
   "body": "",
   "assets": [
    {
     "name": "Buyutec.apk",
-    "size": 34371864,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/Buyutec.apk?v=1"
+    "size": 34371868,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/Buyutec.apk?v=2"
    }
   ]
  },
