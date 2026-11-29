@@ -1,5 +1,19 @@
 [
  {
+  "tag_name": "buyutec-android-v1.0.1",
+  "name": "Büyüteç 1.0.1",
+  "draft": false,
+  "prerelease": false,
+  "body": "",
+  "assets": [
+   {
+    "name": "Buyutec.apk",
+    "size": 34371864,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/Buyutec.apk?v=1"
+   }
+  ]
+ },
+ {
   "tag_name": "reis-android-v1.0.10",
   "name": "Reis 1.0.10",
   "draft": false,
