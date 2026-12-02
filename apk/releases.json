@@ -1,15 +1,15 @@
 [
  {
-  "tag_name": "ev-ekrani-v0.2.72",
-  "name": "Ev Ekranı 0.2.72",
+  "tag_name": "ev-ekrani-v0.2.73",
+  "name": "Ev Ekranı 0.2.73",
   "draft": false,
   "prerelease": false,
-  "body": "Hareketli duvar kağıdı: kediler, yılbaşı ağacı, şömine, deniz, kutup ışıkları, Türk bayrağı (üst çubuk → Duvar kağıdı); Fenerbahçe kartı daraltıldı\n\nXiaomi TV kutusu için Ev Ekranı. Kurulum için depodaki ev-ekrani/README.md dosyasına bakın.",
+  "body": "İnce Fenerbahçe şeridi, uygulamalar yukarıda, saydam dock, Diğer klasörü, maç günü geri sayımı, saate göre duvar kağıdı\n\nXiaomi TV kutusu için Ev Ekranı. Kurulum için depodaki ev-ekrani/README.md dosyasına bakın.",
   "assets": [
    {
     "name": "EvEkrani.apk",
-    "size": 56090472,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/EvEkrani.apk?v=72"
+    "size": 56086876,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/EvEkrani.apk?v=73"
    }
   ]
  },
