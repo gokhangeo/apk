@@ -1,0 +1,137 @@
+{
+ "surum": 1,
+ "liste": [
+  {
+   "id": "kedi_somine",
+   "ad": "Şömine başında kedi",
+   "tur": "video",
+   "grup": "kedi",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/kedi_somine.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/kedi_somine.jpg",
+   "boyut": 4838564,
+   "sha256": "5eec2e2fb0ba7ba37ada29f696673e54144b5146912c0133c72cbcac952dcc1e",
+   "kaynak": "https://pixabay.com/videos/lofi-cat-fireplace-fire-sleeping-246242/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "kedi_yagmur",
+   "ad": "Yağmurlu gecede kedi",
+   "tur": "video",
+   "grup": "kedi",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/kedi_yagmur.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/kedi_yagmur.jpg",
+   "boyut": 8265107,
+   "sha256": "60dedda55b83afab7785ddc99ed6b8c9bf7eda7541b7ec10cce7ccef4ab0bee8",
+   "kaynak": "https://pixabay.com/videos/lofi-cat-sleeping-cute-cartoon-246241/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "kedi_uyku",
+   "ad": "Uyuyan beyaz kedi",
+   "tur": "video",
+   "grup": "kedi",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/kedi_uyku.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/kedi_uyku.jpg",
+   "boyut": 384723,
+   "sha256": "b541165372b2bac8b2f57978a4f9f2b2109b750a9b29ca91cd8ecc577a762a13",
+   "kaynak": "https://pixabay.com/videos/cat-sleep-pet-cozyness-white-cat-39009/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "yilbasi_agac",
+   "ad": "Yılbaşı ağacı ve şömine",
+   "tur": "video",
+   "grup": "yilbasi",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/yilbasi_agac.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/yilbasi_agac.jpg",
+   "boyut": 5919610,
+   "sha256": "260176c254cfc6bca38a1c7cdcf6040dcbffccdd3aba26b19020b0817d7ba668",
+   "kaynak": "https://pixabay.com/videos/christmas-tree-fireplace-twinkle-100317/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "yilbasi_kar",
+   "ad": "Karlı yılbaşı ağacı",
+   "tur": "video",
+   "grup": "yilbasi",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/yilbasi_kar.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/yilbasi_kar.jpg",
+   "boyut": 2611008,
+   "sha256": "7874298bb0fa8a55d3b05b186224b1f47e0dbfe74fb69597d00b3fa3dbab7f35",
+   "kaynak": "https://pixabay.com/videos/christmas-tree-snow-lights-winter-93835/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "somine",
+   "ad": "Şömine",
+   "tur": "video",
+   "grup": "doga",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/somine.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/somine.jpg",
+   "boyut": 1901630,
+   "sha256": "0eccabeccde060cc9a346b12d6ef0c49c9131a5c0a1e7fc45daab230b3a689c7",
+   "kaynak": "https://pixabay.com/videos/fireplace-fire-flames-warmth-warm-1971/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "deniz",
+   "ad": "Dalgalar",
+   "tur": "video",
+   "grup": "doga",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/deniz.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/deniz.jpg",
+   "boyut": 3694576,
+   "sha256": "e7ee5c099233c451a26380366c975cdde705b34db56200aff021934294348895",
+   "kaynak": "https://pixabay.com/videos/waves-sea-ocean-storm-water-tide-71122/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "aurora",
+   "ad": "Kutup ışıkları",
+   "tur": "video",
+   "grup": "doga",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/aurora.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/aurora.jpg",
+   "boyut": 1998689,
+   "sha256": "5eb9aab694295f98843e009d5a6e1056bef4dac12853b58bf4106fab3d163300",
+   "kaynak": "https://pixabay.com/videos/aurora-borealis-northern-lights-90877/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "yagmur",
+   "ad": "Yağmurlu kulübe",
+   "tur": "video",
+   "grup": "doga",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/yagmur.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/yagmur.jpg",
+   "boyut": 1836590,
+   "sha256": "51d4a5e754fdbcb6c90e422c841990c7133d08bb218d5a91c3f784edde202f43",
+   "kaynak": "https://pixabay.com/videos/cozy-cabin-interior-log-trees-208856/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "orman",
+   "ad": "Göl kenarında ateş",
+   "tur": "video",
+   "grup": "doga",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/orman.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/orman.jpg",
+   "boyut": 3487706,
+   "sha256": "b76e82c8a8c027928e95fa7f224cd32f0c136208932dce78a533f22a8962ea1b",
+   "kaynak": "https://pixabay.com/videos/cottage-river-bonfire-autumn-178065/",
+   "lisans": "Pixabay Content License"
+  },
+  {
+   "id": "akvaryum",
+   "ad": "Akvaryum",
+   "tur": "video",
+   "grup": "doga",
+   "url": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/akvaryum.mp4",
+   "kucuk": "https://raw.githubusercontent.com/gokhangeo/apk/main/duvar/akvaryum.jpg",
+   "boyut": 3895303,
+   "sha256": "703ade3bebe55568e539e15af948e63c1c7f1f9761a0552e5e4c4e937dfdde46",
+   "kaynak": "https://pixabay.com/videos/fish-underwater-aquarium-swim-110879/",
+   "lisans": "Pixabay Content License"
+  }
+ ]
+}
