@@ -1,5 +1,24 @@
 [
  {
+  "tag_name": "kutu-kurucu-v1.55",
+  "name": "Kutu Kurucu 1.55",
+  "draft": false,
+  "prerelease": false,
+  "body": "Kutu Kurucu: APK (sessiz kurulum) ve fotoğraf/video gönderme 'Read timed out' ile düşmesin (#168)\n\nİki TV kutusuna telefondan/PC'den APK kurma ve ana ekran seçme aracı. Kurulum: depodaki kutu-kurucu/README.md.",
+  "assets": [
+   {
+    "name": "KutuKurucu.apk",
+    "size": 258334,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/KutuKurucu.apk?v=55"
+   },
+   {
+    "name": "KutuKurucu-Kurulum.apk",
+    "size": 659840,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/KutuKurucu-Kurulum.apk?v=55"
+   }
+  ]
+ },
+ {
   "tag_name": "arac-ekrani-v1.0.72",
   "name": "arac-ekrani-v1.0.72",
   "draft": false,
@@ -220,25 +239,6 @@
     "name": "ZipZip.apk",
     "size": 550356,
     "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/ZipZip.apk?v=32"
-   }
-  ]
- },
- {
-  "tag_name": "kutu-kurucu-v1.51",
-  "name": "Kutu Kurucu 1.51",
-  "draft": false,
-  "prerelease": false,
-  "body": "CI: Linux işleri LINUX_RUNNER değişkeniyle Oracle runner'a yönlendirilebilir (#98)\n\nİki TV kutusuna telefondan/PC'den APK kurma ve ana ekran seçme aracı. Kurulum: depodaki kutu-kurucu/README.md.",
-  "assets": [
-   {
-    "name": "KutuKurucu.apk",
-    "size": 258066,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/KutuKurucu.apk?v=51"
-   },
-   {
-    "name": "KutuKurucu-Kurulum.apk",
-    "size": 659840,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/KutuKurucu-Kurulum.apk?v=51"
    }
   ]
  },
