@@ -1,5 +1,19 @@
 [
  {
+  "tag_name": "ev-ekrani-v0.2.77",
+  "name": "Ev Ekranı 0.2.77",
+  "draft": false,
+  "prerelease": false,
+  "body": "Bekleme ekranı: büyük saat, Mersin havası ve 7 günlük tahmin, Fenerbahçe'nin sıradaki ve son maçı (#169)\n\nXiaomi TV kutusu için Ev Ekranı. Kurulum için depodaki ev-ekrani/README.md dosyasına bakın.",
+  "assets": [
+   {
+    "name": "EvEkrani.apk",
+    "size": 56102176,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/EvEkrani.apk?v=77"
+   }
+  ]
+ },
+ {
   "tag_name": "kutu-kurucu-v1.55",
   "name": "Kutu Kurucu 1.55",
   "draft": false,
@@ -29,20 +43,6 @@
     "name": "AracEkrani.apk",
     "size": 21946427,
     "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/AracEkrani.apk?v=72"
-   }
-  ]
- },
- {
-  "tag_name": "ev-ekrani-v0.2.74",
-  "name": "Ev Ekranı 0.2.74",
-  "draft": false,
-  "prerelease": false,
-  "body": "Hızlı ayar paneli: Wi-Fi, Bluetooth, uyku zamanlayıcı, ekranı kapat, ses, ayarlar ve RAM / son uygulamalar\n\nXiaomi TV kutusu için Ev Ekranı. Kurulum için depodaki ev-ekrani/README.md dosyasına bakın.",
-  "assets": [
-   {
-    "name": "EvEkrani.apk",
-    "size": 56104400,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/EvEkrani.apk?v=74"
    }
   ]
  },
