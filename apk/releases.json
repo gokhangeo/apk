@@ -1,5 +1,24 @@
 [
  {
+  "tag_name": "ruya-fal-v1.0.2",
+  "name": "Rüya & Fal 1.0.2",
+  "draft": false,
+  "prerelease": false,
+  "body": "Rüya & Fal: rüya tabiri, kahve falı ve günlük burç Android uygulaması (#173)",
+  "assets": [
+   {
+    "name": "RuyaFal.apk",
+    "size": 15045787,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/RuyaFal.apk?v=3"
+   },
+   {
+    "name": "ruyafal.json",
+    "size": 222,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/ruyafal.json?v=3"
+   }
+  ]
+ },
+ {
   "tag_name": "ev-ekrani-v0.2.77",
   "name": "Ev Ekranı 0.2.77",
   "draft": false,
