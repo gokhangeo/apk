@@ -1,20 +1,20 @@
 [
  {
-  "tag_name": "ruya-fal-v1.0.3",
-  "name": "Rüya & Fal 1.0.3",
+  "tag_name": "ruya-fal-v1.0.4",
+  "name": "Rüya & Fal 1.0.4",
   "draft": false,
   "prerelease": false,
-  "body": "1.0.3: ChatGPT ile devam et, yorumdan sonra sohbet ve soru çipleri, Günün Sözü (400+ söz) ve paylaşılabilir kartlar, yükselen ve Ay burcu, internetsiz Gökyüzü Takvimi (Ay boşlukta, retrolar, tutulmalar, ay takvimi, niyetler), uygulama içi otomatik güncelleme.",
+  "body": "1.0.4: Aynı gün açılan burç yorumu artık yeniden yazılmadan anında görünür. Burç yorumu yazılırken yazıların üst üste binip titremesi düzeltildi; yorumlar daha kısa ve sade.",
   "assets": [
    {
     "name": "RuyaFal.apk",
-    "size": 15390343,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/RuyaFal.apk?v=4"
+    "size": 15390339,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/RuyaFal.apk?v=5"
    },
    {
     "name": "ruyafal.json",
-    "size": 491,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/ruyafal.json?v=4"
+    "size": 410,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/ruyafal.json?v=5"
    }
   ]
  },
