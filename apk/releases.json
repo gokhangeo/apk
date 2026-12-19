@@ -1,15 +1,15 @@
 [
  {
-  "tag_name": "seslendir-v2.2",
-  "name": "Seslendir 2.2",
+  "tag_name": "seslendir-v2.4",
+  "name": "Seslendir 2.4",
   "draft": false,
   "prerelease": false,
-  "body": "Bağımsız Seslendir TV: sarı tuş, yerel OCR ve Türkçe TTS (#224)\n\nSeslendir Android TV box uygulaması. Android 11+, sarı tuşla altyazı okuma.",
+  "body": "Seslendir: Geri ve düğmeyle durdur, cümleyi kesmeden son altyazıyı beklet (#225)\n\nSeslendir Android TV box uygulaması. Android 11+, sarı tuşla altyazı okuma.",
   "assets": [
    {
     "name": "Seslendir.apk",
-    "size": 55999990,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/Seslendir.apk?v=102"
+    "size": 55999984,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/Seslendir.apk?v=104"
    }
   ]
  },
