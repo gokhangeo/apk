@@ -1,15 +1,15 @@
 [
  {
-  "tag_name": "arac-ekrani-v1.0.86",
-  "name": "arac-ekrani-v1.0.86",
+  "tag_name": "arac-ekrani-v1.0.88",
+  "name": "arac-ekrani-v1.0.88",
   "draft": false,
   "prerelease": false,
   "body": "",
   "assets": [
    {
     "name": "AracEkrani.apk",
-    "size": 21436580,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/AracEkrani.apk?v=86"
+    "size": 21437601,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/AracEkrani.apk?v=88"
    }
   ]
  },
