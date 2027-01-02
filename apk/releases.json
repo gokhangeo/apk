@@ -1,5 +1,19 @@
 [
  {
+  "tag_name": "klipler-v1.0.11",
+  "name": "Klipler 1.0.11",
+  "draft": false,
+  "prerelease": false,
+  "body": "Klipler: ayrı Fragmanlar ekranı, yeni filmler, diziler ve son 7 günün bölüm fragmanları\n\nMüzik klipleri: kategoriler, arama, klipler uygulama içinde doğrudan oynar. TV box (kumanda) ve telefon.",
+  "assets": [
+   {
+    "name": "Klipler.apk",
+    "size": 5633923,
+    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/Klipler.apk?v=11"
+   }
+  ]
+ },
+ {
   "tag_name": "turkiptv-v2.89",
   "name": "TurkIPTV 2.89",
   "draft": false,
@@ -24,20 +38,6 @@
     "name": "AracEkrani.apk",
     "size": 21437601,
     "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/AracEkrani.apk?v=88"
-   }
-  ]
- },
- {
-  "tag_name": "klipler-v1.0.10",
-  "name": "Klipler 1.0.10",
-  "draft": false,
-  "prerelease": false,
-  "body": "Klipler: 30 dakikada bir listeyi ve oynatma sırasını yenile, biten klipleri atla\n\nMüzik klipleri: kategoriler, arama, klipler uygulama içinde doğrudan oynar. TV box (kumanda) ve telefon.",
-  "assets": [
-   {
-    "name": "Klipler.apk",
-    "size": 5632832,
-    "browser_download_url": "https://raw.githubusercontent.com/gokhangeo/apk/main/apk/Klipler.apk?v=10"
    }
   ]
  },
